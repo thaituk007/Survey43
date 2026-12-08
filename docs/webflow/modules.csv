@@ -1,0 +1,41 @@
+﻿Name,Slug,Group,Summary,"Accent color","Required files","Admin only","App path",Guide,Order
+ภาพรวม,overview,แฟ้มสำรวจ,สรุปประชากรและคุณภาพข้อมูลเบื้องต้น,#14B8A6,"5 แฟ้มสำรวจ",false,index.php,start,1
+"Command Center",command-center,วิเคราะห์-AI,"เข็มวัด % ตัวชี้วัดสำคัญ แจ้งเตือน และลิงก์ทุกโมดูลในหน้าเดียว",#7C3AED,ใช้ผลจากทุกโมดูล,false,command.php,command,2
+"แฟ้มข้อมูลสำรวจ 5 แฟ้ม",survey-files,แฟ้มสำรวจ,"PERSON · HOME · ADDRESS · DEATH · CHRONIC ฟอร์มตรวจตามมาตรฐาน",#6366F1,—,false,data.php?f=person,survey,3
+"แผนที่ 3 มิติ",map-3d,คุณภาพข้อมูล-แผนที่,"หลังคาเรือน 3 มิติ ความสูงอาคาร ชั้นข้อมูลกลุ่มเป้าหมาย",#22C55E,"HOME (พิกัด)",false,map.php,map,4
+ศูนย์ข้อมูลน้ำ/ภัยพิบัติ,disaster,คุณภาพข้อมูล-แผนที่,"เขื่อน ระดับน้ำ เรดาร์ฝน CCTV และเบอร์ฉุกเฉิน",#0EA5E9,—,false,disaster.php,disaster,5
+"AI Population Health",population-health,วิเคราะห์-AI,"ประชากร สูงวัย โรคเรื้อรัง การตาย หมู่บ้าน ความเสี่ยง",#D03B3B,"5 แฟ้มสำรวจ",false,health.php,health,6
+"วิเคราะห์ด้วย ML",ml,วิเคราะห์-AI,"กลุ่มเสี่ยง คลัสเตอร์ hotspot ความผิดปกติ",#EC4899,"5 แฟ้มสำรวจ",false,ml.php,analysis,7
+"พยากรณ์ AI",forecast,วิเคราะห์-AI,"พยากรณ์ผู้รับบริการ โรค ยา รายเดือน/ไตรมาส/ปีงบ",#EB6834,"SERVICE, DIAGNOSIS_OPD, DRUG_OPD",false,forecast.php,analysis,8
+"Dental AI",dental,วิเคราะห์-AI,"ครอบคลุมการตรวจช่องปาก ฟันผุ ฟันเทียม ภาระงานรักษา ทำนายฟันผุเพิ่ม",#0EA5E9,DENTAL,false,dental.php,analysis,9
+"EPI AI",epi-ai,วิเคราะห์-AI,"ความครอบคลุมวัคซีนพื้นฐานเด็ก 0–5 ปี เด็กที่ควรตามฉีด (ML) และการวางแผนวัคซีน",#0D9488,"EPI, PERSON, SERVICE",false,epi.php,analysis,10
+"Care Plan AI",care-plan-ai,วิเคราะห์-AI,"แผนดูแลรายบุคคลผู้ป่วยโรคเรื้อรังและผู้สูงอายุ ช่องว่างการดูแลและ ML จัดลำดับความสำคัญ",#9333EA,"CHRONIC, SERVICE, LABFU, CHRONICFU, APPOINTMENT",false,careplan.php,analysis,11
+"INCOME AI",income-ai,วิเคราะห์-AI,"รายได้ตามแฟ้ม 43 แยกสิทธิ พยากรณ์ 12 เดือน และรายได้ที่อาจตกหล่น",#16A34A,"SERVICE, DRUG_OPD, CHARGE_OPD",false,income.php,analysis,12
+"COST AI",cost-ai,วิเคราะห์-AI,"ต้นทุนแปรผันและต้นทุนคงที่ ต้นทุนต่อครั้ง จุดคุ้มทุน พยากรณ์ และยาที่ขายต่ำกว่าทุน",#DC2626,"SERVICE, DRUG_OPD, CHARGE_OPD",false,cost.php,analysis,13
+"NCD Screening AI",ncd-screening-ai,วิเคราะห์-AI,"ความครอบคลุมคัดกรองเบาหวาน/ความดัน ผลผิดปกติที่ยังไม่ยืนยัน และความเสี่ยงเป็นโรครายใหม่ (ML)",#F43F5E,"NCDSCREEN, CHRONIC, PERSON",false,ncds.php,analysis,14
+"แม่และเด็ก AI",maternal-child-ai,วิเคราะห์-AI,"ฝากครรภ์ครั้งแรก ≤ 12 สัปดาห์ ครบ 5 ช่วง หลังคลอด ≥ 3 ครั้ง และผู้ตั้งครรภ์ที่ควรติดตามเชิงรุก",#EC4899,"ANC, PRENATAL, LABOR, POSTNATAL",false,mch.php,analysis,15
+"Medication AI",medication-ai,วิเคราะห์-AI,"ตรวจการรับยาต่อเนื่อง (ขาดยา) ยาหลายขนาน/ซ้ำซ้อนในผู้สูงอายุ และยาที่ควรระวัง เช่น NSAIDs กับไต/ความดัน พร้อม ML เสี่ยงขาดยา",#0EA5E9,"DRUG_OPD, CHRONIC, PERSON",false,medic.php,analysis,16
+"มะเร็ง + วัคซีนผู้ใหญ่ AI",cancer-adult-vaccine-ai,วิเคราะห์-AI,"ความครอบคลุมคัดกรองมะเร็งปากมดลูก เต้านม ลำไส้ใหญ่ และวัคซีนไข้หวัดใหญ่กลุ่มเสี่ยง พร้อมรายชื่อที่ควรชวน",#DB2777,"SPECIALPP, PROCEDURE_OPD, EPI, CHRONIC",false,cvx.php,analysis,17
+"Revisit AI",revisit-ai,วิเคราะห์-AI,"ผู้ที่กลับมารักษาซ้ำด้วยอาการเดิมภายใน 7–14 วัน อัตรารายโรค/รายเดือน และผู้ที่ควรนัดติดตาม (ML)",#F59E0B,"SERVICE, DIAGNOSIS_OPD, APPOINTMENT",false,revisit.php,analysis,18
+"อสม. AI",vhv-ai,วิเคราะห์-AI,"หลังคาเรือนที่ยังไม่มี อสม. รับผิดชอบ (นับเฉพาะ อสม. ที่ยังมีชีวิต) พร้อมข้อเสนอ อสม. ที่อยู่ใกล้และภาระน้อย และ ML",#16A34A,"HOME, PERSON, DEATH, CHRONIC",false,vhv.php,analysis,19
+"โรคร่วม AI",multimorbidity-ai,วิเคราะห์-AI,"ความสัมพันธ์เชิงซ้อนของโรคเรื้อรัง: เครือข่ายโรค (OR ปรับอายุ/เพศ) รูปแบบโรคร่วม ML ปฏิสัมพันธ์ระหว่างโรค และผู้ที่ควรคัดกรองโรคร่วม",#7C3AED,"CHRONIC, PERSON",false,multi.php,analysis,20
+"GIS ML",gis-ml,วิเคราะห์-AI,"แผนที่วิเคราะห์เชิงพื้นที่ระดับหลังคาเรือน: จุดร้อน/จุดเย็น (Getis-Ord Gi*) Moran's I ML ที่ใช้ข้อมูลบ้านข้างเคียง และบ้านที่ควรเยี่ยมสำรวจ",#059669,"HOME, PERSON, CHRONIC",false,gisml.php,analysis,21
+"GIS Analytics",gis-analytics,วิเคราะห์-AI,"การเข้าถึงบริการเชิงพื้นที่: ระยะทางกับการมารับบริการ (ML) จุดร้อนผู้ป่วยเรื้อรังที่ขาดการมารับบริการ กลุ่มและเส้นทางเยี่ยมบ้านเชิงรุก",#0D9488,"HOME, PERSON, CHRONIC, SERVICE",false,gisan.php,analysis,22
+"Entry Lag AI",entry-lag-ai,วิเคราะห์-AI,"ความล่าช้าในการบันทึกข้อมูลย้อนหลัง (D_UPDATE เทียบวันที่บริการ) รายแฟ้ม/เดือน วันปิดยอดรายเดือนที่แนะนำ ปัจจัยที่ทำให้บันทึกช้า (ML) พยากรณ์ และเดือนที่ผิดปกติ",#0891B2,"ทุกแฟ้มที่มี D_UPDATE",false,entrylag.php,analysis,23
+"Palliative AI",palliative-ai,วิเคราะห์-AI,"คัดกรองผู้ที่ควรประเมินความต้องการดูแลแบบประคับประคอง (ไม่พยากรณ์การเสียชีวิต ใช้อย่างระมัดระวังด้านจริยธรรม)",#64748B,"CHRONIC, SPECIALPP, ADMISSION, DEATH",false,pal.php,analysis,24
+"สิทธิการรักษา AI",rights-ai,วิเคราะห์-AI,"ผู้ที่สิทธิว่าง/บัตรหมดอายุ/ไม่ตรงทะเบียน ควรตรวจสอบก่อนให้บริการ และมูลค่าที่เสี่ยงตกหล่น",#0D9488,"CARD, SERVICE, PERSON",false,rights.php,analysis,25
+"Social AI",social-ai,วิเคราะห์-AI,"AI เชิงสังคมศาสตร์: ความเปราะบางของครัวเรือน ผู้สูงอายุอยู่ลำพัง และปัจจัยสังคมที่สัมพันธ์กับการไม่มารับบริการ",#F97316,"PERSON, HOME, CHRONIC, SERVICE",false,social.php,analysis,26
+"DM Remission AI",dm-remission,วิเคราะห์-AI,"เบาหวานชนิดที่ 2 ระยะสงบ (HbA1c < 6.5% ≥ 3 เดือนโดยไม่ใช้ยา) ผู้ที่ควรพิจารณาเข้า NCDs Remission Clinic และผู้ที่ควรตรวจยืนยัน",#7C3AED,"LABFU, DRUG_OPD, CHRONIC, CHRONICFU",false,dmr.php,analysis,27
+"ประชากรแฝง AI",latent-population,วิเคราะห์-AI,"ประชากรที่อยู่จริงเทียบทะเบียนบ้าน ประชากรแฝงรายหมู่บ้าน ผู้ที่ควรทบทวน TYPEAREA และบ้านที่ควรสำรวจซ้ำ",#0891B2,"PERSON, HOME, SERVICE",false,latent.php,analysis,28
+"KPI อบจ. AI",kpi-pao,วิเคราะห์-AI,"KPI อบจ.ชลบุรี 2569 ข้อ 12 ยาสมุนไพร 16 พัฒนาการเด็ก 18 ช่องปากเด็ก 0–2 ปี 19 ฟลูออไรด์ พร้อมคะแนน คาดการณ์ และรายชื่อที่ควรดำเนินการ",#E11D48,"DRUG_OPD, SPECIALPP, EPI, PROCEDURE_OPD, DENTAL",false,kpi.php,analysis,29
+"แพทย์แผนไทย AI",thai-traditional-medicine,วิเคราะห์-AI,"ร้อยละบริการแผนไทย พยากรณ์ ยาสมุนไพร ผู้ป่วยที่ควรส่งต่อแผนไทย",#16A34A,"SERVICE, DIAGNOSIS_OPD, DRUG_OPD",false,ttm.php,analysis,30
+"ADL AI",adl,วิเคราะห์-AI,"ภาวะพึ่งพิงผู้สูงอายุ ติดสังคม/ติดบ้าน/ติดเตียง ทำนายภาวะพึ่งพิงเพิ่ม และผู้ที่ควรคัดกรองก่อน",#8B5CF6,SPECIALPP,false,adl.php,analysis,31
+"Care Gap AI",care-gap,วิเคราะห์-AI,"ผู้ป่วยเรื้อรังเสี่ยงขาดนัด ผู้รับบริการบ่อย โรคร่วม และผู้ที่ยังไม่ลงทะเบียน CHRONIC",#0CA30C,"SERVICE, DIAGNOSIS_OPD",false,care.php,analysis,32
+"Referral Pattern AI",referral,วิเคราะห์-AI,รูปแบบการส่งต่อและการส่งต่อซ้ำ,#1BAF7A,"REFER_HISTORY, SERVICE",false,referral.php,analysis,33
+"การใช้ยา / RDU",drug,วิเคราะห์-AI,"ยาที่ใช้มากและตัวชี้วัด RDU",#8B5CF6,"DRUG_OPD, DIAGNOSIS_OPD",false,drug.php,analysis,34
+"Data Analytics 43 แฟ้ม",analytics43,คุณภาพข้อมูล-แผนที่,"ตรวจตามสเปก v2.4.1 พร้อมรายการที่ต้องแก้ใน HIS",#2A78D6,แฟ้มที่นำเข้า,false,analytics43.php,quality,35
+"Data Quality AI",data-quality,คุณภาพข้อมูล-แผนที่,ตรวจความสัมพันธ์ข้อมูลระหว่างแฟ้ม,#EDA100,"5 แฟ้มสำรวจ",false,dq.php,quality,36
+"ส่งออก 43 แฟ้ม",export,แฟ้มสำรวจ,"ไฟล์ TXT มาตรฐาน รายแฟ้มหรือ zip",#8B5CF6,—,false,export.php,export,37
+นำเข้าข้อมูล,import,ผู้ดูแลระบบ,"นำเข้า 5 แฟ้มสำรวจและแฟ้มบริการอื่นจาก HIS",#0EA5E9,—,true,import.php,import,38
+"Sync กลับ HIS",sync,ผู้ดูแลระบบ,"ส่งรายการเพิ่ม/แก้กลับ JHCIS · MyPCU · HOSxP PCU",#0EA5E9,—,true,sync.php,sync,39
+งานผู้ดูแลระบบ,admin-tools,ผู้ดูแลระบบ,"ตั้งค่า ผู้ใช้ สำรอง/กู้คืน Index ความปลอดภัย ล้างข้อมูล",#64748B,—,true,settings.php,admin,40
